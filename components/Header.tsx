@@ -172,7 +172,7 @@ export default function Header() {
 
             <button
               type="button"
-              className="lg:hidden p-2 text-slate-700 hover:text-slate-900 transition-colors"
+              className="lg:hidden p-2 text-slate-700 hover:text-slate-900 transition-colors bg-white rounded-lg border border-slate-200"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle menu"
             >
